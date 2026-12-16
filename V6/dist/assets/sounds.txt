@@ -1,0 +1,10 @@
+Wikimedia Commons — recordings streamed on opt-in; original files, unmodified.
+Birds chirping in a garden — Akum20, CC0 1.0
+https://commons.wikimedia.org/wiki/File:Birds_chirping_in_a_garden.ogg
+Cafe ambiance — Marble Toast, CC0 1.0
+https://commons.wikimedia.org/wiki/File:Cafe_ambiance.ogg
+https://creativecommons.org/publicdomain/zero/1.0/
+Fountainnoise — Secretlondon, CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Fountainnoise.ogg
+https://creativecommons.org/licenses/by-sa/3.0/
+Offline fallback: local procedural audio generated with Web Audio.
