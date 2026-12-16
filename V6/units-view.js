@@ -1,6 +1,9 @@
 import {links,local,globalPoint,height} from './open-units.js'
 import * as T from 'three'
 import outlines from './outline.json'
+// Plan sheet PDFs are not kept in git; they are attached to the GitHub release tagged v6.3-plans.
+// Change this one constant to move them somewhere else.
+const PLAN_PDF_BASE='https://github.com/habshidev/alsirah-3d-tour/releases/download/v6.3-plans/'
 const tx=(tr,k,d)=>tr?tr(k):d
 const code=(u,tr)=>(u.id[0]==='J'?tx(tr,'unitPrefixJiwar','سوق الجوار · '):tx(tr,'unitPrefixSohbah','سوق الصحبة · '))+'R'+u.id.slice(1)
 export function unitView({$,model,scene,nav,relocate,canvas,change,tr}){
@@ -29,7 +32,7 @@ function renderMeta(){
 }
 function open(u){
 shownUnit=u;shown=model.shops.find(a=>a.id===u.id)
-$('#pdf').href='plans/'+u.ref.split('-R')[0].replace('/','-')+'-R'+u.id.slice(1)+'.pdf'
+$('#pdf').href=PLAN_PDF_BASE+u.ref.split('-R')[0].replace('/','-')+'-R'+u.id.slice(1)+'.pdf'
 $('#pages').replaceChildren();outlines[u.id].forEach((v,i)=>{let b=document.createElement('button');b.onclick=()=>select(i);$('#pages').append(b)})
 renderMeta();select(0);panel.showModal()}
 $('#closePlan').onclick=()=>panel.close()
